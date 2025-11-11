@@ -1,0 +1,21 @@
+{
+  "name": "vitest-import-alias",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "imports": {
+    "#my-lib": {
+      "bun": "./lib/bun_lib.js",
+      "import": "./lib/node_lib.js" 
+    }
+  },
+  "devDependencies": {
+    "vitest": "^4.0.8"
+  }
+}
